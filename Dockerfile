@@ -25,7 +25,7 @@ ENV NODE_ENV=production
 WORKDIR /app
 
 RUN apk add --no-cache nodejs yarn git build-base && \
-    gem install shakapacker -v 9.7.0
+    gem install shakapacker
 
 COPY ./package.json ./yarn.lock ./
 
