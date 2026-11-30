@@ -1,9 +1,8 @@
 <title>
   <%= turbo_native_app? ? content_for(:native_title) : (content_for(:html_title) || 'GMWS eSign') %>
 </title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+<%# GMWS eSign: Instrument Serif (SIL OFL 1.1, public/fonts/InstrumentSerif-OFL.txt), served from this site %>
+<style>@font-face{font-family:"Instrument Serif";src:url("/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-display:swap}</style>
 <%= render 'shared/meta' %>
 <% if turbo_native_app? %>
   <meta name="turbo-cache-control" content="no-preview">
