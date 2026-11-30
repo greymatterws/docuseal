@@ -2,22 +2,32 @@ module.exports = {
   future: {
     hoverOnlyWhenSupported: true
   },
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['"Instrument Serif"', 'Georgia', '"Times New Roman"', 'serif']
+      }
+    }
+  },
   plugins: [
     require('daisyui')
   ],
   daisyui: {
     themes: [
       {
+        // GMWS eSign look (colors of greymatterws.com/ts/)
         docuseal: {
           'color-scheme': 'light',
-          primary: '#e4e0e1',
-          secondary: '#ef9fbc',
-          accent: '#eeaf3a',
-          neutral: '#291334',
-          'base-100': '#faf7f5',
-          'base-200': '#efeae6',
-          'base-300': '#e7e2df',
-          'base-content': '#291334',
+          primary: '#C7C7C5',
+          'primary-content': '#0F161F',
+          secondary: '#5B6573',
+          accent: '#565B62',
+          neutral: '#0F161F',
+          'neutral-content': '#ECEAE7',
+          'base-100': '#E4E3E0',
+          'base-200': '#D7D6D3',
+          'base-300': '#CBCAC6',
+          'base-content': '#0F161F',
           '--rounded-btn': '1.9rem',
           '--tab-border': '2px',
           '--tab-radius': '.5rem'

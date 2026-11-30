@@ -105,7 +105,11 @@
         href="https://www.docuseal.com/start"
         target="_blank"
         class="underline"
-      >DocuSeal</a> - {{ t('open_source_documents_software') }}
+      >DocuSeal</a> - {{ t('open_source_documents_software') }} · <a
+        href="https://github.com/greymatterws/docuseal"
+        target="_blank"
+        class="underline"
+      >Source</a>
     </div>
   </div>
 </template>
