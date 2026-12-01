@@ -138,7 +138,7 @@ module Submissions
       composer.page_style(:default, page_size:) do |canvas, style|
         box = canvas.context.box(:media)
         canvas.save_graphics_state do
-          canvas.fill_color('FAF7F5')
+          canvas.fill_color('F8FAFC')
                 .rectangle(0, 0, box.width, 20)
                 .rectangle(0, box.height - 20, box.width, 20)
                 .fill
