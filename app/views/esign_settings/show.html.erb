@@ -101,9 +101,7 @@
               </td>
             </tr>
           <% end %>
-          <% unless Docuseal.multitenant? %>
-            <%= render 'default_signature_row' %>
-          <% end %>
+          <%# GMWS: no "DocuSeal Trusted Signature" (paid plan) row %>
         </tbody>
       </table>
     </div>
